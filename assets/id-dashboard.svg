@@ -237,7 +237,7 @@
         <circle cx="0" cy="0" r="2" fill="#ffffff"/>
       </g>
       <text x="16" y="0" class="f-mono" font-size="10.5" font-weight="700" fill="#64748b" letter-spacing="1">
-        LATEST DISPATCH: <tspan fill="#86efac" font-weight="800">pooja-sri</tspan> // ACTIVE
+        LATEST DISPATCH: <tspan fill="#86efac" font-weight="800">sakthirenganathan-dev</tspan> // ACTIVE
       </text>
     </g>
   </g>
@@ -324,7 +324,7 @@
   <!-- Footer: Automated Dispatch Sync -->
   <g transform="translate(600, 375)" text-anchor="middle">
     <text class="f-mono" font-size="10.5" fill="#64748b" letter-spacing="1.8">
-      LAST TELEMETRY SYNC: <tspan fill="#a855f7" font-weight="700">2026-12-03 23:08 UTC</tspan> // LIVE GITHUB ACTION DISPATCH · ZERO FABRICATED METRICS
+      LAST TELEMETRY SYNC: <tspan fill="#a855f7" font-weight="700">2026-12-04 12:22 UTC</tspan> // LIVE GITHUB ACTION DISPATCH · ZERO FABRICATED METRICS
     </text>
   </g>
 </svg>
